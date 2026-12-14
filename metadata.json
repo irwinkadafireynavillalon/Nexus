@@ -1,0 +1,6 @@
+{
+  "name": "KDF Nexus",
+  "description": "Cliente autónomo 3D Cyberpunk para orquestador de IA local (Termux, Wi-Fi, WireGuard VPN y Hotspot) con voz TTS/STT y adjuntos Base64.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
